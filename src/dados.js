@@ -1,7 +1,7 @@
 // =====================================================
 //  TODOS OS TEXTOS DO PORTFÓLIO FICAM AQUI
 //  Troque o que está entre aspas pelo seu conteúdo.
-//  Para adicionar uma aula, atividade, integrante ou
+//  Para adicionar uma aula, atividade ou
 //  regra, copie um bloco { ... } inteiro e cole abaixo,
 //  separado por vírgula.
 // =====================================================
@@ -500,8 +500,7 @@ export const projeto = {
     "Pequenos e médios produtores rurais costumam controlar talhões, safras, insumos e colheitas em cadernos ou planilhas soltas, o que dificulta saber quanto foi gasto e quanto cada área produziu. O AgroGestor organiza essas informações em um só lugar: o produtor cadastra suas fazendas e talhões, registra cada safra do plantio à colheita, controla o estoque de insumos e de grãos e acompanha a produtividade de cada área.",
 
   equipe: [
-    { nome: "Moisés Shadeck", ra: "1051392611012", responsabilidade: "Modelagem das classes, diagrama UML e documentação" },
-    { nome: "Homer Betinatti", ra: "105139261016", responsabilidade: "Implementação das regras de negócio, validações e testes" },
+    { nome: "Moisés Shadeck", ra: "1051392611012", responsabilidade: "Responsável pelo projeto" },
   ],
 
   // Os códigos RN01, RN02... são gerados automaticamente

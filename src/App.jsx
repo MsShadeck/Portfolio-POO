@@ -316,7 +316,7 @@ function Projeto() {
       <div className="container">
         <header className="secao-cabecalho">
           <h2>Projeto POO</h2>
-          <p>Projeto em equipe: tema, integrantes, regras de negócio, as quatro etapas da Avaliação II e a versão final.</p>
+          <p>Projeto individual: tema, autoria, regras de negócio, as quatro etapas da Avaliação II e a versão final.</p>
         </header>
 
         <div className="projeto-tema">
@@ -326,14 +326,14 @@ function Projeto() {
         </div>
 
         <div className="projeto-bloco">
-          <h3 className="subtitulo">Equipe</h3>
+          <h3 className="subtitulo">Autoria</h3>
           <div className="tabela-rolagem">
             <table className="tabela-equipe">
               <thead>
                 <tr>
                   <th scope="col">Nome</th>
                   <th scope="col">RA</th>
-                  <th scope="col">Responsabilidade inicial</th>
+                  <th scope="col">Responsabilidade</th>
                 </tr>
               </thead>
               <tbody>
