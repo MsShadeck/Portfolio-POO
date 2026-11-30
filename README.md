@@ -2,6 +2,8 @@
 
 Portfólio digital de Moisés Shadeck para a disciplina Técnicas de Programação I (TP I), do 2º semestre de DSM na Fatec Indaiatuba. Reúne o diário de bordo, as 16 atividades e o projeto AgroGestor.
 
+**Site:** https://portfolio-poo.vercel.app
+
 ## Como rodar o site
 
 É preciso ter o Node.js 22.12 ou mais recente.
