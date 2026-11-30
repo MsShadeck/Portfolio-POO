@@ -1,0 +1,26 @@
+=== AGROGESTOR ===
+
+--- Cadastros ---
+Produtor: Produtor Exemplo (CPF final 00)
+Fazenda Boa Terra (Indaiatuba): 100 ha
+Talhão T-01: 40 ha
+
+--- Safra e insumos ---
+Safra de Soja (em andamento)
+Soja: 2100.0 kg; quantidade com 5% de reserva para replantio.
+  Estoque restante: Semente Soja: 7900.0 kg
+NPK: 8000.0 kg; distribuir conforme a análise de solo.
+  Estoque restante: Fertilizante NPK: 2000.0 kg
+Produto Exemplo: 80.0 L; usar EPI e respeitar 30 dias de carência.
+  Estoque restante: Defensivo Produto Exemplo: 9920.0 L
+
+--- Colheita e armazenamento ---
+Safra de Soja (encerrada)
+Produtividade: 60.00 sacas/ha
+Silo de Soja: 2000 de 3000 sacas
+
+--- Teste das regras de negócio ---
+[BLOQUEADO] CPF repetido: Já existe um produtor com este CPF.
+[BLOQUEADO] Talhão sem área livre: A soma dos talhões ultrapassa a área da fazenda.
+[BLOQUEADO] Insumo após a colheita: A safra já foi encerrada.
+[BLOQUEADO] Silo acima do limite: Capacidade do silo insuficiente.

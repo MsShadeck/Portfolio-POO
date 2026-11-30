@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+.env*
+.playwright-cli
+__pycache__/
+*.pyc
+*.db
